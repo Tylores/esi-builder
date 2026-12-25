@@ -1,0 +1,17 @@
+[package]
+name = "esi-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "esi-ws"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+esi-core.workspace = true
+esi-ingest.workspace = true
+esi-web.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
